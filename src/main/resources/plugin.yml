@@ -1,0 +1,13 @@
+name: XmasEvent
+version: 1.0
+main: me.xmas.event.XmasEventPlugin
+api-version: '1.21'
+commands:
+  xmasevent:
+    description: Управление новогодним ивентом
+    usage: /xmasevent <start|stop>
+    permission: xmasevent.admin
+permissions:
+  xmasevent.admin:
+    description: Доступ к запуску и остановке ивента
+    default: op
